@@ -1,17 +1,5 @@
 [
   {
-    "date": "2026-11-21",
-    "topic": "integrated health monitoring with predictive maintenance"
-  },
-  {
-    "date": "2026-11-21",
-    "topic": "valkey drops skiplist for b+tree"
-  },
-  {
-    "date": "2026-11-21",
-    "topic": "automated drone health grounding"
-  },
-  {
     "date": "2026-11-22",
     "topic": "fast sine transform for shafranov"
   },
@@ -118,5 +106,17 @@
   {
     "date": "2026-11-30",
     "topic": "caps lock mouse meme"
+  },
+  {
+    "date": "2026-12-02",
+    "topic": "cluely overlay ui update"
+  },
+  {
+    "date": "2026-12-02",
+    "topic": "apple approves fake meta ads"
+  },
+  {
+    "date": "2026-12-02",
+    "topic": "cluely overlay vs screenshot"
   }
 ]
