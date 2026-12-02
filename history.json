@@ -1,17 +1,5 @@
 [
   {
-    "date": "2026-11-22",
-    "topic": "fast sine transform for shafranov"
-  },
-  {
-    "date": "2026-11-22",
-    "topic": "lean proof of riemann hypothesis"
-  },
-  {
-    "date": "2026-11-22",
-    "topic": "personal site vs framework"
-  },
-  {
     "date": "2026-11-23",
     "topic": "fast fixed‑boundary grad‑shafranov solver"
   },
@@ -118,5 +106,17 @@
   {
     "date": "2026-12-02",
     "topic": "cluely overlay vs screenshot"
+  },
+  {
+    "date": "2026-12-03",
+    "topic": "profile readme badge update"
+  },
+  {
+    "date": "2026-12-03",
+    "topic": "nsa post‑quantum advisory"
+  },
+  {
+    "date": "2026-12-03",
+    "topic": "automating readme badges"
   }
 ]
