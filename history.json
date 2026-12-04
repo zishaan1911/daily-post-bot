@@ -1,17 +1,5 @@
 [
   {
-    "date": "2026-11-23",
-    "topic": "fast fixed‑boundary grad‑shafranov solver"
-  },
-  {
-    "date": "2026-11-23",
-    "topic": "xnu linux mac gui on linux"
-  },
-  {
-    "date": "2026-11-23",
-    "topic": "portfolio bot vs manual html"
-  },
-  {
     "date": "2026-11-24",
     "topic": "vertical pd control added"
   },
@@ -118,5 +106,17 @@
   {
     "date": "2026-12-03",
     "topic": "automating readme badges"
+  },
+  {
+    "date": "2026-12-04",
+    "topic": "airc ui and cli improvements"
+  },
+  {
+    "date": "2026-12-04",
+    "topic": "tailscale post‑quantum key exchange"
+  },
+  {
+    "date": "2026-12-04",
+    "topic": "drake on cli binary"
   }
 ]
