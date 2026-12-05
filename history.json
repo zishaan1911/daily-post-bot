@@ -1,17 +1,5 @@
 [
   {
-    "date": "2026-11-24",
-    "topic": "vertical pd control added"
-  },
-  {
-    "date": "2026-11-24",
-    "topic": "nvidia brings back jensen"
-  },
-  {
-    "date": "2026-11-24",
-    "topic": "automated stats card update"
-  },
-  {
     "date": "2026-11-25",
     "topic": "ark sos mobile integration"
   },
@@ -118,5 +106,17 @@
   {
     "date": "2026-12-04",
     "topic": "drake on cli binary"
+  },
+  {
+    "date": "2026-12-05",
+    "topic": "inheritance support in crucible compiler"
+  },
+  {
+    "date": "2026-12-05",
+    "topic": "openai matrix multiplication claim"
+  },
+  {
+    "date": "2026-12-05",
+    "topic": "drake meme about compiler complexity"
   }
 ]
