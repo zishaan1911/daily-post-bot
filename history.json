@@ -1,17 +1,5 @@
 [
   {
-    "date": "2026-11-25",
-    "topic": "ark sos mobile integration"
-  },
-  {
-    "date": "2026-11-25",
-    "topic": "ios safari fps workaround"
-  },
-  {
-    "date": "2026-11-25",
-    "topic": "drake ark sos tech choice"
-  },
-  {
     "date": "2026-11-26",
     "topic": "amphibious delivery drone challenges"
   },
@@ -118,5 +106,17 @@
   {
     "date": "2026-12-05",
     "topic": "drake meme about compiler complexity"
+  },
+  {
+    "date": "2026-12-06",
+    "topic": "crucible static linking and -O1"
+  },
+  {
+    "date": "2026-12-06",
+    "topic": "agent memory overload lesson"
+  },
+  {
+    "date": "2026-12-06",
+    "topic": "linear scan regalloc upgrade"
   }
 ]
