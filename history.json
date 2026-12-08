@@ -1,17 +1,5 @@
 [
   {
-    "date": "2026-11-27",
-    "topic": "scroll‑driven landing page added"
-  },
-  {
-    "date": "2026-11-27",
-    "topic": "ai makes self‑hosting fun"
-  },
-  {
-    "date": "2026-11-27",
-    "topic": "hero image scroll battle"
-  },
-  {
     "date": "2026-11-28",
     "topic": "real‑time tokamak plasma simulator"
   },
@@ -118,5 +106,17 @@
   {
     "date": "2026-12-07",
     "topic": "drake static linking meme"
+  },
+  {
+    "date": "2026-12-08",
+    "topic": "token‑lean code search addition"
+  },
+  {
+    "date": "2026-12-08",
+    "topic": "unprivileged tcp port hijack"
+  },
+  {
+    "date": "2026-12-08",
+    "topic": "token‑lean search meme"
   }
 ]
