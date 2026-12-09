@@ -1,17 +1,5 @@
 [
   {
-    "date": "2026-11-28",
-    "topic": "real‑time tokamak plasma simulator"
-  },
-  {
-    "date": "2026-11-28",
-    "topic": "linux kernel in wasm"
-  },
-  {
-    "date": "2026-11-28",
-    "topic": "drake meme about wasm tokamak"
-  },
-  {
     "date": "2026-11-29",
     "topic": "ad‑free android music player"
   },
@@ -118,5 +106,17 @@
   {
     "date": "2026-12-08",
     "topic": "token‑lean search meme"
+  },
+  {
+    "date": "2026-12-09",
+    "topic": "added move semantics to crucible"
+  },
+  {
+    "date": "2026-12-09",
+    "topic": "nano banana 3 hype"
+  },
+  {
+    "date": "2026-12-09",
+    "topic": "drake compiler vs std"
   }
 ]
