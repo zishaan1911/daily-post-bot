@@ -1,17 +1,5 @@
 [
   {
-    "date": "2026-11-29",
-    "topic": "ad‑free android music player"
-  },
-  {
-    "date": "2026-11-29",
-    "topic": "audible removes audiobook downloads"
-  },
-  {
-    "date": "2026-11-29",
-    "topic": "audible download removal meme"
-  },
-  {
     "date": "2026-11-30",
     "topic": "keynav adds visual cursor ring"
   },
@@ -118,5 +106,17 @@
   {
     "date": "2026-12-09",
     "topic": "drake compiler vs std"
+  },
+  {
+    "date": "2026-12-10",
+    "topic": "globalwits popup guard implementation"
+  },
+  {
+    "date": "2026-12-10",
+    "topic": "github sponsors fee controversy"
+  },
+  {
+    "date": "2026-12-10",
+    "topic": "github sponsors meme"
   }
 ]
