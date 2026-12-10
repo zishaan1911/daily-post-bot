@@ -1,17 +1,5 @@
 [
   {
-    "date": "2026-11-30",
-    "topic": "keynav adds visual cursor ring"
-  },
-  {
-    "date": "2026-11-30",
-    "topic": "failover rehearsal daily test"
-  },
-  {
-    "date": "2026-11-30",
-    "topic": "caps lock mouse meme"
-  },
-  {
     "date": "2026-12-02",
     "topic": "cluely overlay ui update"
   },
@@ -118,5 +106,17 @@
   {
     "date": "2026-12-10",
     "topic": "github sponsors meme"
+  },
+  {
+    "date": "2026-12-11",
+    "topic": "globalwits popup guard implementation"
+  },
+  {
+    "date": "2026-12-11",
+    "topic": "github sponsors fee controversy"
+  },
+  {
+    "date": "2026-12-11",
+    "topic": "popup guard vs sleep loops"
   }
 ]
