@@ -1,14 +1,6 @@
 [
   {
     "date": "2026-12-02",
-    "topic": "cluely overlay ui update"
-  },
-  {
-    "date": "2026-12-02",
-    "topic": "apple approves fake meta ads"
-  },
-  {
-    "date": "2026-12-02",
     "topic": "cluely overlay vs screenshot"
   },
   {
@@ -118,5 +110,13 @@
   {
     "date": "2026-12-11",
     "topic": "popup guard vs sleep loops"
+  },
+  {
+    "date": "2026-12-12",
+    "topic": "deepseek ipo valuation hype"
+  },
+  {
+    "date": "2026-12-12",
+    "topic": "token lean search meme"
   }
 ]
