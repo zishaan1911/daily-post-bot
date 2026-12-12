@@ -1,17 +1,5 @@
 [
   {
-    "date": "2026-12-02",
-    "topic": "cluely overlay vs screenshot"
-  },
-  {
-    "date": "2026-12-03",
-    "topic": "profile readme badge update"
-  },
-  {
-    "date": "2026-12-03",
-    "topic": "nsa post‑quantum advisory"
-  },
-  {
     "date": "2026-12-03",
     "topic": "automating readme badges"
   },
@@ -118,5 +106,17 @@
   {
     "date": "2026-12-12",
     "topic": "token lean search meme"
+  },
+  {
+    "date": "2026-12-13",
+    "topic": "rustdb readme and changelog update"
+  },
+  {
+    "date": "2026-12-13",
+    "topic": "gpt-6.3 astra naming hype"
+  },
+  {
+    "date": "2026-12-13",
+    "topic": "readme prettier than broken code"
   }
 ]
