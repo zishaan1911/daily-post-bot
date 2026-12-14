@@ -1,17 +1,5 @@
 [
   {
-    "date": "2026-12-03",
-    "topic": "automating readme badges"
-  },
-  {
-    "date": "2026-12-04",
-    "topic": "airc ui and cli improvements"
-  },
-  {
-    "date": "2026-12-04",
-    "topic": "tailscale post‑quantum key exchange"
-  },
-  {
     "date": "2026-12-04",
     "topic": "drake on cli binary"
   },
@@ -118,5 +106,17 @@
   {
     "date": "2026-12-13",
     "topic": "readme prettier than broken code"
+  },
+  {
+    "date": "2026-12-14",
+    "topic": "globalwits mcp antigravity installer"
+  },
+  {
+    "date": "2026-12-14",
+    "topic": "github sponsors payout delays"
+  },
+  {
+    "date": "2026-12-14",
+    "topic": "antigravity installer meme"
   }
 ]
