@@ -1,17 +1,5 @@
 [
   {
-    "date": "2026-12-04",
-    "topic": "drake on cli binary"
-  },
-  {
-    "date": "2026-12-05",
-    "topic": "inheritance support in crucible compiler"
-  },
-  {
-    "date": "2026-12-05",
-    "topic": "openai matrix multiplication claim"
-  },
-  {
     "date": "2026-12-05",
     "topic": "drake meme about compiler complexity"
   },
@@ -118,5 +106,17 @@
   {
     "date": "2026-12-14",
     "topic": "antigravity installer meme"
+  },
+  {
+    "date": "2026-12-15",
+    "topic": "antigravity cli batch routing"
+  },
+  {
+    "date": "2026-12-15",
+    "topic": "github sponsors payout issue"
+  },
+  {
+    "date": "2026-12-15",
+    "topic": "antigravity installer vs manual setup"
   }
 ]
