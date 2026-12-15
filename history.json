@@ -1,17 +1,5 @@
 [
   {
-    "date": "2026-12-05",
-    "topic": "drake meme about compiler complexity"
-  },
-  {
-    "date": "2026-12-06",
-    "topic": "crucible static linking and -O1"
-  },
-  {
-    "date": "2026-12-06",
-    "topic": "agent memory overload lesson"
-  },
-  {
     "date": "2026-12-06",
     "topic": "linear scan regalloc upgrade"
   },
@@ -118,5 +106,17 @@
   {
     "date": "2026-12-15",
     "topic": "antigravity installer vs manual setup"
+  },
+  {
+    "date": "2026-12-16",
+    "topic": "globalwits mcp ui overhaul"
+  },
+  {
+    "date": "2026-12-16",
+    "topic": "go llm tooling debate"
+  },
+  {
+    "date": "2026-12-16",
+    "topic": "antigravity installer meme"
   }
 ]
