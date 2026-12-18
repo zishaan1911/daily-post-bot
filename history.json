@@ -1,17 +1,5 @@
 [
   {
-    "date": "2026-12-07",
-    "topic": "drake static linking meme"
-  },
-  {
-    "date": "2026-12-08",
-    "topic": "token‑lean code search addition"
-  },
-  {
-    "date": "2026-12-08",
-    "topic": "unprivileged tcp port hijack"
-  },
-  {
     "date": "2026-12-08",
     "topic": "token‑lean search meme"
   },
@@ -118,5 +106,17 @@
   {
     "date": "2026-12-17",
     "topic": "auth shortcut meme"
+  },
+  {
+    "date": "2026-12-18",
+    "topic": "auto‑solving globalwits captcha"
+  },
+  {
+    "date": "2026-12-18",
+    "topic": "electron replaced by rune"
+  },
+  {
+    "date": "2026-12-18",
+    "topic": "ditch electron for rune"
   }
 ]
