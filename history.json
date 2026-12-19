@@ -1,17 +1,5 @@
 [
   {
-    "date": "2026-12-08",
-    "topic": "token‑lean search meme"
-  },
-  {
-    "date": "2026-12-09",
-    "topic": "added move semantics to crucible"
-  },
-  {
-    "date": "2026-12-09",
-    "topic": "nano banana 3 hype"
-  },
-  {
     "date": "2026-12-09",
     "topic": "drake compiler vs std"
   },
@@ -118,5 +106,17 @@
   {
     "date": "2026-12-18",
     "topic": "ditch electron for rune"
+  },
+  {
+    "date": "2026-12-19",
+    "topic": "terminal style portfolio bot"
+  },
+  {
+    "date": "2026-12-19",
+    "topic": "cockroachdb closed source move"
+  },
+  {
+    "date": "2026-12-19",
+    "topic": "cockroachdb license meme"
   }
 ]
