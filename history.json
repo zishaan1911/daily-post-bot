@@ -1,17 +1,5 @@
 [
   {
-    "date": "2026-12-09",
-    "topic": "drake compiler vs std"
-  },
-  {
-    "date": "2026-12-10",
-    "topic": "globalwits popup guard implementation"
-  },
-  {
-    "date": "2026-12-10",
-    "topic": "github sponsors fee controversy"
-  },
-  {
     "date": "2026-12-10",
     "topic": "github sponsors meme"
   },
@@ -118,5 +106,17 @@
   {
     "date": "2026-12-19",
     "topic": "cockroachdb license meme"
+  },
+  {
+    "date": "2026-12-20",
+    "topic": "terminal portfolio with self‑updating bot"
+  },
+  {
+    "date": "2026-12-20",
+    "topic": "claude api fees workaround"
+  },
+  {
+    "date": "2026-12-20",
+    "topic": "drake prefers auto‑updating over manual html"
   }
 ]
