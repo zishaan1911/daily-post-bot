@@ -1,17 +1,5 @@
 [
   {
-    "date": "2026-12-11",
-    "topic": "popup guard vs sleep loops"
-  },
-  {
-    "date": "2026-12-12",
-    "topic": "deepseek ipo valuation hype"
-  },
-  {
-    "date": "2026-12-12",
-    "topic": "token lean search meme"
-  },
-  {
     "date": "2026-12-13",
     "topic": "rustdb readme and changelog update"
   },
@@ -118,5 +106,17 @@
   {
     "date": "2026-12-21",
     "topic": "drake on bot‑generated portfolio sections"
+  },
+  {
+    "date": "2026-12-22",
+    "topic": "terminal‑style portfolio with auto‑updating bot"
+  },
+  {
+    "date": "2026-12-22",
+    "topic": "anthropic's gated claude 5.6 release"
+  },
+  {
+    "date": "2026-12-22",
+    "topic": "drake prefers auto‑updating portfolio"
   }
 ]
