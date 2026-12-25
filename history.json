@@ -1,17 +1,5 @@
 [
   {
-    "date": "2026-12-15",
-    "topic": "antigravity cli batch routing"
-  },
-  {
-    "date": "2026-12-15",
-    "topic": "github sponsors payout issue"
-  },
-  {
-    "date": "2026-12-15",
-    "topic": "antigravity installer vs manual setup"
-  },
-  {
     "date": "2026-12-16",
     "topic": "globalwits mcp ui overhaul"
   },
@@ -118,5 +106,17 @@
   {
     "date": "2026-12-24",
     "topic": "bot vs hand‑written html meme"
+  },
+  {
+    "date": "2026-12-25",
+    "topic": "terminal‑style auto‑updating portfolio"
+  },
+  {
+    "date": "2026-12-25",
+    "topic": "open source ai lobbying"
+  },
+  {
+    "date": "2026-12-25",
+    "topic": "bot vs manual updates"
   }
 ]
