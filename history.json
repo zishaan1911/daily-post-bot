@@ -1,17 +1,5 @@
 [
   {
-    "date": "2026-12-16",
-    "topic": "globalwits mcp ui overhaul"
-  },
-  {
-    "date": "2026-12-16",
-    "topic": "go llm tooling debate"
-  },
-  {
-    "date": "2026-12-16",
-    "topic": "antigravity installer meme"
-  },
-  {
     "date": "2026-12-17",
     "topic": "self‑updating terminal portfolio"
   },
@@ -117,6 +105,18 @@
   },
   {
     "date": "2026-12-25",
+    "topic": "bot vs manual updates"
+  },
+  {
+    "date": "2026-12-26",
+    "topic": "terminal style auto‑updating portfolio"
+  },
+  {
+    "date": "2026-12-26",
+    "topic": "freenet 1.0 release"
+  },
+  {
+    "date": "2026-12-26",
     "topic": "bot vs manual updates"
   }
 ]
