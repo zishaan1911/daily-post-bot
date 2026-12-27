@@ -1,17 +1,5 @@
 [
   {
-    "date": "2026-12-17",
-    "topic": "self‑updating terminal portfolio"
-  },
-  {
-    "date": "2026-12-17",
-    "topic": "pgbouncer security update"
-  },
-  {
-    "date": "2026-12-17",
-    "topic": "auth shortcut meme"
-  },
-  {
     "date": "2026-12-18",
     "topic": "auto‑solving globalwits captcha"
   },
@@ -118,5 +106,17 @@
   {
     "date": "2026-12-26",
     "topic": "bot vs manual updates"
+  },
+  {
+    "date": "2026-12-27",
+    "topic": "terminal style portfolio with bot"
+  },
+  {
+    "date": "2026-12-27",
+    "topic": "laptop sized open ai models"
+  },
+  {
+    "date": "2026-12-27",
+    "topic": "bot vs manual updates meme"
   }
 ]
