@@ -1,17 +1,5 @@
 [
   {
-    "date": "2026-12-18",
-    "topic": "auto‑solving globalwits captcha"
-  },
-  {
-    "date": "2026-12-18",
-    "topic": "electron replaced by rune"
-  },
-  {
-    "date": "2026-12-18",
-    "topic": "ditch electron for rune"
-  },
-  {
     "date": "2026-12-19",
     "topic": "terminal style portfolio bot"
   },
@@ -117,6 +105,18 @@
   },
   {
     "date": "2026-12-27",
+    "topic": "bot vs manual updates meme"
+  },
+  {
+    "date": "2026-12-28",
+    "topic": "auto‑updating terminal portfolio"
+  },
+  {
+    "date": "2026-12-28",
+    "topic": "gpu json parsing hype"
+  },
+  {
+    "date": "2026-12-28",
     "topic": "bot vs manual updates meme"
   }
 ]
