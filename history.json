@@ -1,17 +1,5 @@
 [
   {
-    "date": "2026-12-19",
-    "topic": "terminal style portfolio bot"
-  },
-  {
-    "date": "2026-12-19",
-    "topic": "cockroachdb closed source move"
-  },
-  {
-    "date": "2026-12-19",
-    "topic": "cockroachdb license meme"
-  },
-  {
     "date": "2026-12-20",
     "topic": "terminal portfolio with self‑updating bot"
   },
@@ -117,6 +105,18 @@
   },
   {
     "date": "2026-12-28",
+    "topic": "bot vs manual updates meme"
+  },
+  {
+    "date": "2026-12-29",
+    "topic": "terminal‑style auto‑updating portfolio"
+  },
+  {
+    "date": "2026-12-29",
+    "topic": "ansible registry breach"
+  },
+  {
+    "date": "2026-12-29",
     "topic": "bot vs manual updates meme"
   }
 ]
