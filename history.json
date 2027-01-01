@@ -1,17 +1,5 @@
 [
   {
-    "date": "2026-12-22",
-    "topic": "terminal‑style portfolio with auto‑updating bot"
-  },
-  {
-    "date": "2026-12-22",
-    "topic": "anthropic's gated claude 5.6 release"
-  },
-  {
-    "date": "2026-12-22",
-    "topic": "drake prefers auto‑updating portfolio"
-  },
-  {
     "date": "2026-12-23",
     "topic": "terminal style auto‑updating portfolio"
   },
@@ -118,5 +106,17 @@
   {
     "date": "2026-12-31",
     "topic": "auto‑updating portfolio meme"
+  },
+  {
+    "date": "2027-01-01",
+    "topic": "kata windows installer woes"
+  },
+  {
+    "date": "2027-01-01",
+    "topic": "spacex grok 5 launch"
+  },
+  {
+    "date": "2027-01-01",
+    "topic": "drake unsigned installer meme"
   }
 ]
