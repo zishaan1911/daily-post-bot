@@ -1,17 +1,5 @@
 [
   {
-    "date": "2026-12-23",
-    "topic": "terminal style auto‑updating portfolio"
-  },
-  {
-    "date": "2026-12-23",
-    "topic": "openrouter verified zdr announcement"
-  },
-  {
-    "date": "2026-12-23",
-    "topic": "drake bot vs manual updates"
-  },
-  {
     "date": "2026-12-24",
     "topic": "terminal‑style auto‑updating portfolio"
   },
@@ -118,5 +106,17 @@
   {
     "date": "2027-01-01",
     "topic": "drake unsigned installer meme"
+  },
+  {
+    "date": "2027-01-02",
+    "topic": "profile readme badge update"
+  },
+  {
+    "date": "2027-01-02",
+    "topic": "vim security flaw reaction"
+  },
+  {
+    "date": "2027-01-02",
+    "topic": "bot vs manual readme updates"
   }
 ]
